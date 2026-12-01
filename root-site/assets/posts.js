@@ -12,6 +12,16 @@
 const HFM_POSTS = [
   {
     branch: "dispatch",
+    vol: 1, no: 30,
+    title: "Seed to Stitch",
+    deck: "She came to this through dirt rather than fashion, and you can feel it in the weave.",
+    date: "2026-12-01",
+    readMins: 3,
+    url: "/archive/dispatch/harvest-mill/",
+    tags: ["Apparel", "Manufacturing"]
+  },
+  {
+    branch: "dispatch",
     vol: 1, no: 29,
     title: "It Starts with Hands",
     deck: "At nearly every fork, All Good chose the grounded, pricey option.",
