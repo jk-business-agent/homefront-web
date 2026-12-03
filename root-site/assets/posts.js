@@ -11,6 +11,16 @@
 
 const HFM_POSTS = [
   {
+    branch: "craftsmans_letter",
+    vol: 1, no: 31,
+    title: "Nvidia and National Security",
+    deck: "Only when answering to the marketplace and prudent law can the market truly be free.",
+    date: "2026-12-03",
+    readMins: 6,
+    url: "/archive/craftsmans_letter/nvidia/",
+    tags: ["American Commerce", "American Founding", "Pillar V"]
+  },
+  {
     branch: "dispatch",
     vol: 1, no: 30,
     title: "Seed to Stitch",
