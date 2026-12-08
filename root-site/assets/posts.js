@@ -11,6 +11,16 @@
 
 const HFM_POSTS = [
   {
+    branch: "dispatch",
+    vol: 1, no: 32,
+    title: "A Nurse and a Label",
+    deck: "The “relief” sitting on her own bathroom counter was about to become her business.",
+    date: "2026-12-08",
+    readMins: 3,
+    url: "/archive/dispatch/naples-soap-company/",
+    tags: ["Personal Care", "Manufacturing"]
+  },
+  {
     branch: "craftsmans_letter",
     vol: 1, no: 31,
     title: "Nvidia and National Security",
