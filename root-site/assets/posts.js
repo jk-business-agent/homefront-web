@@ -11,6 +11,16 @@
 
 const HFM_POSTS = [
   {
+    branch: "craftsmans_letter",
+    vol: 1, no: 33,
+    title: "A Black Ribbon on the Arm",
+    deck: "Virtue, to these men, ran well past the sweat of industry.",
+    date: "2026-12-10",
+    readMins: 4,
+    url: "/archive/craftsmans_letter/black-ribbon/",
+    tags: ["History", "American Founding", "Pillar III"]
+  },
+  {
     branch: "dispatch",
     vol: 1, no: 32,
     title: "A Nurse and a Label",
