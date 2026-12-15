@@ -11,6 +11,16 @@
 
 const HFM_POSTS = [
   {
+    branch: "dispatch",
+    vol: 1, no: 34,
+    title: "Clean Floors and Sick Dogs",
+    deck: "Here was the stuff he'd been using to make the house clean and safe, and it was more than likely laying the dog out every week.",
+    date: "2026-12-15",
+    readMins: 4,
+    url: "/archive/dispatch/puracy/",
+    tags: ["Home Goods", "Manufacturing"]
+  },
+  {
     branch: "craftsmans_letter",
     vol: 1, no: 33,
     title: "A Black Ribbon on the Arm",
